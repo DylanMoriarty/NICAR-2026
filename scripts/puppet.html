@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=600">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7f7f7;
+    }
+    .map-container {
+      width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      padding: 24px;
+      text-align: center;
+    }
+    .sport-icon {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 16px 0 8px 0;
+      font-size: 1.5em;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="map-container">
+    <svg id="map" width="600" height="400"></svg>
+  </div>
+</body>
+  <script src="./lib/d3.min.js"></script>
+  <script src="./lib/d3-geo.min.js"></script>
+  <script src="./lib/topojson-client.min.js"></script>
+  <script src="./puppet.js"></script>s
+</html>

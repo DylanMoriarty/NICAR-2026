@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@turf/distance": "^7.3.4",
+    "d3-dsv": "^3.0.1",
+    "file-system": "^2.2.2",
+    "open": "^11.0.0",
+    "path": "^0.12.7"
+  }
+}
